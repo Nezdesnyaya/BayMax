@@ -1,0 +1,11 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title> Something intresting... </title>
+ </head>
+ <body>
+  x<sup>2</sup><br>
+  H<sup>2</sup>0<br>
+ </body>
+ </html>
